@@ -1,0 +1,8 @@
+/
+data/mysql/
+data/mysql/db/
+*.log
+*.sqlite3
+__pycache__/
+.env
+.git

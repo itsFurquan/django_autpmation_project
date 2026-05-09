@@ -24,3 +24,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# ignore the data directory from local
+data/
+data/mysql/
+data/mysql/db/
